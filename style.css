@@ -1,0 +1,27 @@
+body {
+	
+	
+    background-color: #2E8B57;
+    
+}
+   h1 {
+	   color:#F4A460;
+       font-family:"inconsolata"
+   } 
+   h2 {
+	   color:#F4A460;
+	   font-family:"oswald"
+   }
+   h3 {
+	   color:#40E0D0;
+	   font-family:"oswald"
+   }
+   .destaque {	
+       background-color:#EE82EE;
+	   margin: 0 px 0;
+	   border-left: 2px solid #40E0D0;
+   }
+   
+   /*1- A minha maior dificuldade foi o destaque, pelo facto de que eu queria juntar o destaque tanto no titulo "h3" como no paragrafo, a seguir a este, sem deixar um espaço sem o destaque. Para solucionar este problema eu apercebi-me que estava apenas a meter o destaque individualmente em ambos, e apercebi-me que se eu os atribui-se uma divisória (div) entre eles eu poderia destacá-los como conjunto, não ficando assim o espaço indesejado.
+2-O meu erro mais comum foi o destaque.
+3-Eu vou falar do href e para que serve. O href serve para interligar duas páginas web, através de hipertexto, garantido a existencia da internet, pois sem hipertexto não há internert. Neste trabalho usei o comando href sobretudo para ligar a minha pagina de HTML com a minha página de CSS para decorá-la.*/
